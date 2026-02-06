@@ -1,0 +1,144 @@
+2. HTML Forms
+Theory Assignment
+ Question 1: What are HTML forms used for? Describe the purpose of the input, textarea,
+select, and button elements.
+
+
+What are HTML Forms Used For?
+HTML forms are used to collect user input on a webpage. They allow users to enter and submit information such as login details, feedback, registration data, search queries, and more. The data collected from forms is usually sent to a server for processing.
+
+Purpose of Form Elements
+1. <input> Element
+
+It is the most commonly used form element.
+
+It allows users to enter different types of data depending on its type attribute.
+
+Examples:
+
+Text input (type="text") – For entering names or small text.
+
+Password input (type="password") – For entering hidden text like passwords.
+
+Email input (type="email") – For entering email addresses.
+
+Radio buttons and checkboxes – For selecting options.
+
+2. <textarea> Element
+
+It is used to collect large amounts of text.
+
+Usually used for comments, feedback, or messages.
+
+It allows multiple lines of text.
+
+3. <select> Element
+
+It is used to create a drop-down list.
+
+Allows users to select one or more options from a list.
+
+Options are defined using the <option> tag.
+
+4. <button> Element
+
+It is used to perform actions like submitting or resetting a form.
+
+It can also be used to trigger JavaScript functions.
+
+Common types include submit button and reset button.
+ Question 2: Explain the difference between the GET and POST methods in form submission.
+When should each be used?
+Difference Between GET and POST Methods in Form Submission:
+
+GET and POST are two methods used in HTML forms to send data from the user’s browser to the server. They differ in how they send and handle the data.
+
+1. GET Method
+
+Explanation:
+The GET method sends form data as part of the URL.
+
+Features:
+
+Data is visible in the browser URL.
+
+Data length is limited.
+
+Can be bookmarked.
+
+Faster than POST.
+
+Less secure because data is visible.
+
+Example:
+
+www.example.com/form?name=Kanha&city=Surat
+
+
+When to Use GET:
+
+When requesting or retrieving data from the server.
+
+When the data is not sensitive (like search queries).
+
+When you want users to bookmark or share the URL.
+
+2. POST Method
+
+Explanation:
+The POST method sends form data inside the request body, not in the URL.
+
+Features:
+
+Data is not visible in the URL.
+
+Can send large amounts of data.
+
+More secure than GET.
+
+Cannot be bookmarked.
+
+When to Use POST:
+
+When submitting sensitive data (passwords, personal details).
+
+When sending large data.
+
+When updating or inserting data into a database.
+
+Main Differences Between GET and POST
+Feature	GET	POST
+Data Location	Sent in URL	Sent in request body
+Security	Less secure	More secure
+Data Size	Limited	Large amount allowed
+Bookmarking	Allowed	Not allowed
+Usage	Fetching data	Sending or updating data.
+
+ Question 3: What is the purpose of the label element in a form, and how does it improve
+accessibility?
+Purpose of the <label> Element in a Form:
+The <label> element is used to define a label or description for form input fields such as text boxes, checkboxes, radio buttons, and others. It helps users understand what information they need to enter in a particular field.
+
+How <label> Improves Accessibility
+1. Better Understanding for Users
+
+It clearly describes the purpose of the input field.
+
+Helps users know what information is required.
+
+2. Helps Screen Readers
+
+Screen readers read the label along with the input field.
+
+This makes forms easier to use for visually impaired users.
+
+3. Improves Click Area
+
+When a label is connected to an input field, clicking the label also selects or focuses on the input field.
+
+This is especially useful for checkboxes and radio buttons.
+
+4. Makes Forms More Organized
+
+Labels make forms look clear, structured, and user-friendly.
+

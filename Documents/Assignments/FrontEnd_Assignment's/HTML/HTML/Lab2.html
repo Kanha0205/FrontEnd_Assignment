@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <!-- Lab Assignment
+ Task: Create a contact form with the following fields:
+o Full name (text input)
+o Email (email input)
+o Phone number (tel input)
+o Subject (dropdown menu)
+o Message (textarea)
+o Submit button -->
+    <form action="/action_page">
+        <h3>Registration Form</h3>
+
+        <hr>
+        <label for="fname">Full Name:</label>
+        <input type="text" id="fname" maxlength="20" required>
+        <br>
+        <br>
+        <label for="femail">Email:</label>
+        <input type="email" id="femail" required> <br>
+        <br>
+        <label for="fphone">Phone number:</label>
+        <input type="tel" id="fphone" minlength="10" maxlength="10" pattern="[0-9]{10}">
+        <br>
+        <br>
+        <label for="fsubject">Menu:</label>
+        <br>
+        <section id="fsubject">
+            <option value="genral inquiry">Genral inquiry</option>
+            <option value="custmore support">Custmore Support</option>
+            <option value="feedback">Feedback</option>
+        </section>
+        
+
+        <label for="fmassage">Massage:</label>
+        <textarea id="fmassage"  required></textarea>
+        <br>
+        <br>
+        <button name="fbutton" type="submit">Submit</button>
+    </form>
+
+</body>
+</html>

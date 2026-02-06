@@ -1,0 +1,201 @@
+1. HTML Basics
+Theory Assignment
+ Question 1: Define HTML. What is the purpose of HTML in web development?
+Definition of HTML:
+HTML (HyperText Markup Language) is the standard language used to create and design web pages. It uses different tags and elements to structure content such as text, images, links, tables, and videos on a webpage.
+
+ Question 2: Explain the basic structure of an HTML document. Identify the mandatory tags
+and their purposes.
+Basic Structure of an HTML Document:
+An HTML document has a fixed and standard structure that helps web browsers understand and display the content properly. It is made up of different tags, and each tag has a specific purpose.
+
+Basic HTML Document Structure:
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Page Title</title>
+</head>
+<body>
+    <h1>Welcome to My Web Page</h1>
+    <p>This is a sample paragraph.</p>
+</body>
+</html>
+
+Mandatory Tags and Their Purposes:
+
+<!DOCTYPE html>
+
+It tells the browser that the document is written in HTML5.
+
+It helps the browser to display the webpage correctly.
+
+<html> Tag
+
+This is the root element of an HTML document.
+
+All other HTML elements are written inside this tag.
+
+<head> Tag
+
+It contains information about the webpage that is not shown directly on the page.
+
+It includes title, meta information, links to CSS, and scripts.
+
+<title> Tag
+
+It defines the title of the webpage.
+
+The title appears on the browser tab.
+
+<body> Tag
+
+It contains all the visible content of the webpage.
+
+Text, images, links, headings, tables, and other elements are placed inside this tag.
+
+Question 3: What is the difference between block-level elements and inline elements in
+HTML? Provide examples of each.
+Difference Between Block-Level Elements and Inline Elements in HTML:
+
+In HTML, elements are mainly divided into block-level elements and inline elements based on how they appear and behave on a webpage.
+
+1. Block-Level Elements
+
+Definition:
+Block-level elements always start on a new line and take up the full width available on the webpage.
+
+Features:
+
+Starts from a new line.
+
+Takes full width of the page.
+
+Can contain inline elements and other block elements.
+
+Examples:
+
+<div> – Used to create sections or containers.
+
+<p> – Used to define a paragraph.
+
+<h1> to <h6> – Used for headings.
+
+<ul> and <ol> – Used for lists.
+
+Example Code:
+
+<div>This is a block element</div>
+<p>This is a paragraph</p>
+
+2. Inline Elements
+
+Definition:
+Inline elements do not start on a new line and only take the width required for their content.
+
+Features:
+
+Does not start from a new line.
+
+Takes only necessary width.
+
+Usually used inside block elements.
+
+Examples:
+
+<span> – Used to style small sections of text.
+
+<a> – Used to create links.
+
+<b> or <strong> – Used to make text bold.
+
+<i> or <em> – Used to make text italic.
+
+Example Code:
+
+<p>This is <span>inline</span> element and <a href="#">link</a>.</p>
+
+Question 4: Discuss the role of semantic HTML. Why is it important for accessibility and SEO?
+Provide examples of semantic elements.
+
+Role of Semantic HTML:
+Semantic HTML uses meaningful tags that clearly describe the purpose of the content inside them. These tags help browsers, developers, and search engines understand the structure and meaning of a webpage.
+
+Importance of Semantic HTML
+1. Improves Accessibility
+
+Semantic tags help screen readers understand webpage content better.
+
+They make websites easier to navigate for people with disabilities.
+
+Assistive technologies can identify important sections like navigation, main content, and footer.
+
+2. Improves SEO (Search Engine Optimization)
+
+Search engines can easily understand webpage content using semantic tags.
+
+Helps search engines rank webpages more accurately.
+
+Makes content more organized and meaningful, which improves search visibility.
+
+3. Better Code Readability
+
+Makes HTML code easier to understand for developers.
+
+Helps in maintaining and updating the website.
+
+4. Proper Webpage Structure
+
+Provides a clear layout of different sections of a webpage.
+
+Examples of Semantic HTML Elements
+
+<header>
+
+Represents the top section of a webpage or section.
+
+Usually contains logo, title, or navigation links.
+
+<nav>
+
+Defines navigation links or menus.
+
+<section>
+
+Represents a section of content.
+
+<article>
+
+Represents independent content like blog posts or news articles.
+
+<aside>
+
+Used for sidebar or additional information.
+
+<footer>
+
+Represents the bottom section of a webpage.
+
+Usually contains copyright or contact information.
+
+Example Code:
+<header>
+    <h1>My Website</h1>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+</nav>
+
+<section>
+    <article>
+        <h2>Article Title</h2>
+        <p>This is an article content.</p>
+    </article>
+</section>
+
+<footer>
+    <p>Copyright 2026</p>
+</footer>
+
+
