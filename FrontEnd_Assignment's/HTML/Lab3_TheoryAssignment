@@ -1,0 +1,108 @@
+3. HTML Tables
+Theory Assignment
+ Question 1: Explain the structure of an HTML table and the purpose of each of the following
+elements: <table>, <tr>, <th>, <td>, and <thead>.
+
+Structure of an HTML Table:
+An HTML table is used to organize and display data in rows and columns. It is created using different table-related tags, and each tag has a specific purpose to properly structure the data.
+
+Purpose of Table Elements
+1. <table> Element
+
+It is the main container used to create a table.
+
+All table rows and columns are written inside this tag.
+
+2. <tr> Element (Table Row)
+
+It is used to create a row in a table.
+
+A table can contain multiple rows.
+
+3. <th> Element (Table Header)
+
+It is used to define header cells in a table.
+
+Text inside <th> is usually bold and centered by default.
+
+It represents column or row headings.
+
+4. <td> Element (Table Data)
+
+It is used to define normal data cells inside a table.
+
+It contains the actual data or content of the table.
+
+5. <thead> Element (Table Head)
+
+It is used to group the header content of a table.
+
+It usually contains table headings inside <th> tags.
+
+Helps in organizing table structure and improves readability.
+
+ Question 2: What is the difference between colspan and rowspan in tables? Provide
+examples.
+Difference Between colspan and rowspan in HTML Tables:
+
+In HTML tables, colspan and rowspan attributes are used to merge or combine table cells. They help in creating better table layouts and organizing data properly.
+
+1. colspan Attribute
+
+Explanation:
+colspan is used to merge two or more columns into a single cell. It allows a cell to spread across multiple columns.
+
+Purpose:
+
+Used when one cell needs to cover more than one column.
+
+Helps in creating headings or grouped data across columns.
+
+2. rowspan Attribute
+
+Explanation:
+rowspan is used to merge two or more rows into a single cell. It allows a cell to extend vertically across multiple rows.
+
+Purpose:
+
+Used when one cell needs to cover more than one row.
+
+Helps in grouping related row data.
+
+Question 3: Why should tables be used sparingly for layout purposes? What is a better
+alternative?
+
+Why Tables Should Be Used Sparingly for Layout Purposes:
+In the early days of web development, tables were often used to design webpage layouts. However, using tables for layout is now discouraged because it creates several problems.
+
+Problems with Using Tables for Layout
+1. Poor Accessibility
+
+Screen readers and assistive technologies expect tables to contain data, not page layouts.
+
+This makes websites difficult to use for people with disabilities.
+
+2. Difficult to Maintain
+
+Table-based layouts create complex and lengthy code.
+
+It becomes harder to edit, update, or redesign the webpage.
+
+3. Slower Performance
+
+Browsers take more time to load and display table-based layouts.
+
+It can reduce website performance.
+
+4. Lack of Flexibility
+
+Tables are not responsive and do not adjust easily to different screen sizes like mobile phones or tablets.
+
+5. Poor SEO
+
+Search engines may not properly understand webpage structure when tables are used for layout instead of data.
+
+Better Alternative
+
+The better alternative is to use CSS (Cascading Style Sheets) for webpage layout.
+
